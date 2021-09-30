@@ -1,0 +1,7 @@
+Welcome to the SQL-Hotel-Booking-Database wiki
+
+Step 1 
+* Use Excel to connect the data to SQL
+* Create the database in SQL
+
+
